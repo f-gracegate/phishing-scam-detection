@@ -39,7 +39,7 @@ dependencies:
   firebase_core: ^5.2.0
   firebase_messaging: ^17.1.0
   local_auth: ^3.0.2
-  mobile_scanner: ^7.5.0
+  mobile_scanner: ^7.5.1
 
 dev_dependencies:
   flutter_test:
